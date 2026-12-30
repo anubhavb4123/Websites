@@ -33,9 +33,12 @@ export const isFirebaseConfigured = Boolean(
     firebaseConfig.appId
 );
 
-// Strictly false in all production builds (import.meta.env.DEV is statically replaced by Vite).
-// Also false whenever real Firebase credentials are configured.
-export const isLocalDevSandbox = import.meta.env.DEV && !isFirebaseConfigured;
+// Active only when Firebase credentials are NOT configured AND either running locally in Vite dev
+// or explicitly built as a standalone client-demo showcase (`VITE_DEMO_MODE=true`).
+// Always false for real customer production builds.
+export const isLocalDevSandbox =
+  !isFirebaseConfigured &&
+  (import.meta.env.DEV || env.VITE_DEMO_MODE?.trim().toLowerCase() === 'true');
 
 let app: FirebaseApp | null = null;
 let auth: Auth | null = null;

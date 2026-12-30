@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { Lock, ArrowLeft, Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { useStore } from '../../context/StoreContext';
+import { isLocalDevSandbox } from '../../lib/firebase';
 import { BrandMark } from '../../components/common/BrandMark';
 import { updateSeo } from '../../lib/seo';
 
@@ -33,6 +34,18 @@ export function AdminLoginPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
+
+    if (isLocalDevSandbox) {
+      setSubmitting(true);
+      try {
+        await login('demo@pharmacy.local', 'Demo@1234');
+        navigate(from, { replace: true });
+      } finally {
+        setSubmitting(false);
+      }
+      return;
+    }
+
     if (!email.trim() || !password) {
       setError('Please enter both your admin email and password.');
       return;

@@ -99,7 +99,7 @@ export function AdminLicenceSettingsPage() {
               type="text"
               value={licence.pharmacyName}
               onChange={(e) => setLicence({ ...licence, pharmacyName: e.target.value })}
-              placeholder="e.g. Arogya Seva Medical Store (Prop. ...)"
+              placeholder="e.g. Your Store Name (Prop. ...)"
               className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 text-sm focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 focus:outline-none"
             />
           </div>

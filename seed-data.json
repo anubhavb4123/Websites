@@ -1,20 +1,20 @@
 {
   "store": {
     "profile": {
-      "name": "Arogya Seva Medical Store",
-      "tagline": "Genuine medicines, caring pharmacist guidance, serving Gomti Nagar since 2016",
-      "aboutText": "Arogya Seva Medical Store is a licensed retail pharmacy in Gomti Nagar, Lucknow, Uttar Pradesh. We dispense genuine allopathic medicines, OTC essentials, chronic care medications, and healthcare devices at our counter with guidance from our registered pharmacist. All prescription medicines are dispensed only against a valid registered medical practitioner prescription.",
+      "name": "Your Store Name",
+      "tagline": "Your store tagline — genuine medicines & trusted pharmacist guidance",
+      "aboutText": "Your Store Name is a licensed retail pharmacy located in Your City, Uttar Pradesh. Update this section anytime from the Admin Panel to share your store's story, years of service, and commitment to genuine medicines. All prescription medicines are dispensed at the counter only against a valid prescription.",
       "logoUrl": "",
       "heroImageUrl": "",
-      "phone": "+91 98765 43210",
-      "whatsapp": "919876543210",
-      "email": "contact@arogyasevamedical.example",
-      "address": "Shop No. 12, Vikas Khand 3, Near Patrakarpuram Chauraha, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patrakarpuram+Chauraha+Gomti+Nagar+Lucknow+Uttar+Pradesh",
+      "phone": "+91 00000 00000",
+      "whatsapp": "910000000000",
+      "email": "contact@yourstore.com",
+      "address": "Your Shop No., Market / Road, Your Area, Your City, Uttar Pradesh 000000",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uttar+Pradesh",
       "themeColor": "#0f766e",
       "showPrices": true,
       "homeDelivery": true,
-      "deliveryArea": "Gomti Nagar, Indira Nagar & nearby 3 km area (store counter verified orders)",
+      "deliveryArea": "Your delivery area & nearby radius (editable from Admin Panel)",
       "services": {
         "bpCheck": true,
         "sugarCheck": true
@@ -30,19 +30,19 @@
       "sunday": { "open": "09:00", "close": "21:00", "closed": false }
     },
     "licence": {
-      "pharmacyName": "Arogya Seva Medical Store (Prop. Shree Ganesh Pharma)",
-      "form20": "UP-LKO-20-DEMO-1042",
-      "form21": "UP-LKO-21-DEMO-1043",
-      "holderName": "Shree Anil Kumar Shukla",
-      "premisesAddress": "Shop No. 12, Vikas Khand 3, Near Patrakarpuram Chauraha, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "pharmacyName": "Your Pharmacy Name (As on Drug Licence)",
+      "form20": "UP-XXX-20-XXXXX",
+      "form21": "UP-XXX-21-XXXXX",
+      "holderName": "Your Licence Holder / Proprietor Name",
+      "premisesAddress": "Your Licensed Premises Address, City, Uttar Pradesh - PIN",
       "validFrom": "2024-04-01",
       "validTo": "2029-03-31",
-      "issuingAuthority": "Assistant Commissioner (Drugs), Lucknow Division, FSDA Uttar Pradesh"
+      "issuingAuthority": "Assistant Commissioner (Drugs), Your Division, FSDA Uttar Pradesh"
     },
     "pharmacist": {
-      "name": "Rajesh Kumar Verma",
-      "registrationNumber": "UPPC-DEMO-48219",
-      "qualification": "B.Pharm (Registered Pharmacist, UP State Pharmacy Council)",
+      "name": "Your Registered Pharmacist Name",
+      "registrationNumber": "UPPC-XXXXX",
+      "qualification": "B.Pharm / D.Pharm (UP State Pharmacy Council)",
       "photoUrl": ""
     },
     "meta": {

@@ -79,7 +79,7 @@ export function AdminPharmacistSettingsPage() {
               type="text"
               value={pharmacist.name}
               onChange={(e) => setPharmacist({ ...pharmacist, name: e.target.value })}
-              placeholder="e.g. Rajesh Kumar Verma"
+              placeholder="e.g. Your Pharmacist Full Name"
               className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 text-sm focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 focus:outline-none"
             />
           </div>
@@ -93,7 +93,7 @@ export function AdminPharmacistSettingsPage() {
               type="text"
               value={pharmacist.registrationNumber}
               onChange={(e) => setPharmacist({ ...pharmacist, registrationNumber: e.target.value })}
-              placeholder="e.g. UPPC-48219"
+              placeholder="e.g. UPPC-XXXXX"
               className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 font-mono text-sm focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 focus:outline-none"
             />
           </div>

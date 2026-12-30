@@ -332,7 +332,7 @@ export function AdminStoreSettingsPage() {
               type="text"
               value={profile.deliveryArea}
               onChange={(e) => setProfile({ ...profile, deliveryArea: e.target.value })}
-              placeholder="e.g. Gomti Nagar & nearby 3 km radius"
+              placeholder="e.g. Your area & nearby 3 km radius"
               className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 text-sm focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 focus:outline-none"
             />
           </div>
