@@ -1,0 +1,85 @@
+{
+  "store": {
+    "profile": {
+      "name": "Arogya Seva Medical Store",
+      "tagline": "Genuine medicines, caring pharmacist guidance, serving Gomti Nagar since 2016",
+      "aboutText": "Arogya Seva Medical Store is a licensed retail pharmacy in Gomti Nagar, Lucknow, Uttar Pradesh. We dispense genuine allopathic medicines, OTC essentials, chronic care medications, and healthcare devices at our counter with guidance from our registered pharmacist. All prescription medicines are dispensed only against a valid registered medical practitioner prescription.",
+      "logoUrl": "",
+      "heroImageUrl": "",
+      "phone": "+91 98765 43210",
+      "whatsapp": "919876543210",
+      "email": "contact@arogyasevamedical.example",
+      "address": "Shop No. 12, Vikas Khand 3, Near Patrakarpuram Chauraha, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patrakarpuram+Chauraha+Gomti+Nagar+Lucknow+Uttar+Pradesh",
+      "themeColor": "#0f766e",
+      "showPrices": true,
+      "homeDelivery": true,
+      "deliveryArea": "Gomti Nagar, Indira Nagar & nearby 3 km area (store counter verified orders)",
+      "services": {
+        "bpCheck": true,
+        "sugarCheck": true
+      }
+    },
+    "hours": {
+      "monday": { "open": "08:00", "close": "22:30", "closed": false },
+      "tuesday": { "open": "08:00", "close": "22:30", "closed": false },
+      "wednesday": { "open": "08:00", "close": "22:30", "closed": false },
+      "thursday": { "open": "08:00", "close": "22:30", "closed": false },
+      "friday": { "open": "08:00", "close": "22:30", "closed": false },
+      "saturday": { "open": "08:00", "close": "22:30", "closed": false },
+      "sunday": { "open": "09:00", "close": "21:00", "closed": false }
+    },
+    "licence": {
+      "pharmacyName": "Arogya Seva Medical Store (Prop. Shree Ganesh Pharma)",
+      "form20": "UP-LKO-20-DEMO-1042",
+      "form21": "UP-LKO-21-DEMO-1043",
+      "holderName": "Shree Anil Kumar Shukla",
+      "premisesAddress": "Shop No. 12, Vikas Khand 3, Near Patrakarpuram Chauraha, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "validFrom": "2024-04-01",
+      "validTo": "2029-03-31",
+      "issuingAuthority": "Assistant Commissioner (Drugs), Lucknow Division, FSDA Uttar Pradesh"
+    },
+    "pharmacist": {
+      "name": "Rajesh Kumar Verma",
+      "registrationNumber": "UPPC-DEMO-48219",
+      "qualification": "B.Pharm (Registered Pharmacist, UP State Pharmacy Council)",
+      "photoUrl": ""
+    },
+    "meta": {
+      "stockLastUpdated": 1798624800000,
+      "lowStockThreshold": 5
+    }
+  },
+  "inventory": {
+    "med_001": { "name": "Dolo 650 Tablet", "genericName": "Paracetamol 650mg", "brand": "Dolo", "manufacturer": "Micro Labs Ltd", "category": "Fever & Pain Relief", "packSize": "Strip of 15 tablets", "mrp": 34.5, "quantity": 64, "statusOverride": "", "batchNumber": "DL2408A", "expiryDate": "2028-02-29", "prescriptionRequired": false, "notes": "Common antipyretic & analgesic", "updatedAt": 1798624800000 },
+    "med_002": { "name": "Crocin Advance 500", "genericName": "Paracetamol 500mg", "brand": "Crocin", "manufacturer": "Haleon India", "category": "Fever & Pain Relief", "packSize": "Strip of 20 tablets", "mrp": 22, "quantity": 45, "statusOverride": "", "batchNumber": "CR9912", "expiryDate": "2028-01-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798621200000 },
+    "med_003": { "name": "Combiflam Tablet", "genericName": "Ibuprofen 400mg + Paracetamol 325mg", "brand": "Combiflam", "manufacturer": "Sanofi India", "category": "Fever & Pain Relief", "packSize": "Strip of 20 tablets", "mrp": 48, "quantity": 28, "statusOverride": "", "batchNumber": "CF1182", "expiryDate": "2027-11-30", "prescriptionRequired": false, "notes": "", "updatedAt": 1798617600000 },
+    "med_004": { "name": "Zerodol-SP Tablet", "genericName": "Aceclofenac 100mg + Paracetamol 325mg + Serratiopeptidase 15mg", "brand": "Zerodol-SP", "manufacturer": "Ipca Laboratories", "category": "Fever & Pain Relief", "packSize": "Strip of 10 tablets", "mrp": 128, "quantity": 4, "statusOverride": "", "batchNumber": "ZD7741", "expiryDate": "2027-09-30", "prescriptionRequired": true, "notes": "Take after food as directed by physician", "updatedAt": 1798614000000 },
+    "med_005": { "name": "Augmentin 625 Duo Tablet", "genericName": "Amoxycillin 500mg + Clavulanic Acid 125mg", "brand": "Augmentin", "manufacturer": "GSK Pharmaceuticals", "category": "Antibiotics", "packSize": "Strip of 10 tablets", "mrp": 223, "quantity": 22, "statusOverride": "", "batchNumber": "AG4012", "expiryDate": "2027-10-31", "prescriptionRequired": true, "notes": "Schedule H antibiotic — valid prescription required", "updatedAt": 1798624800000 },
+    "med_006": { "name": "Azithral 500 Tablet", "genericName": "Azithromycin 500mg", "brand": "Azithral", "manufacturer": "Alembic Pharmaceuticals", "category": "Antibiotics", "packSize": "Strip of 5 tablets", "mrp": 132, "quantity": 19, "statusOverride": "", "batchNumber": "AZ5120", "expiryDate": "2027-12-31", "prescriptionRequired": true, "notes": "Complete prescribed course", "updatedAt": 1798621200000 },
+    "med_007": { "name": "Taxim-O 200 Tablet", "genericName": "Cefixime 200mg", "brand": "Taxim-O", "manufacturer": "Alkem Laboratories", "category": "Antibiotics", "packSize": "Strip of 10 tablets", "mrp": 118, "quantity": 3, "statusOverride": "", "batchNumber": "TX2089", "expiryDate": "2027-02-15", "prescriptionRequired": true, "notes": "Near-expiry batch — verify before dispensing", "updatedAt": 1798617600000 },
+    "med_008": { "name": "Pan-D Capsule", "genericName": "Pantoprazole 40mg + Domperidone 30mg", "brand": "Pan-D", "manufacturer": "Alkem Laboratories", "category": "Acidity & Digestion", "packSize": "Strip of 15 capsules", "mrp": 215, "quantity": 38, "statusOverride": "", "batchNumber": "PD3304", "expiryDate": "2028-02-29", "prescriptionRequired": true, "notes": "", "updatedAt": 1798614000000 },
+    "med_009": { "name": "Omez 20 Capsule", "genericName": "Omeprazole 20mg", "brand": "Omez", "manufacturer": "Dr. Reddy's Laboratories", "category": "Acidity & Digestion", "packSize": "Strip of 20 capsules", "mrp": 62, "quantity": 52, "statusOverride": "", "batchNumber": "OM8842", "expiryDate": "2028-01-31", "prescriptionRequired": true, "notes": "", "updatedAt": 1798624800000 },
+    "med_010": { "name": "Digene Mint Gel", "genericName": "Magnesium Hydroxide + Aluminium Hydroxide + Simethicone", "brand": "Digene", "manufacturer": "Abbott Healthcare", "category": "Acidity & Digestion", "packSize": "Bottle of 200 ml", "mrp": 168, "quantity": 14, "statusOverride": "", "batchNumber": "DG9021", "expiryDate": "2027-10-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798621200000 },
+    "med_011": { "name": "Electral ORS Powder", "genericName": "Oral Rehydration Salts (WHO Formula)", "brand": "Electral", "manufacturer": "FDC Ltd", "category": "Acidity & Digestion", "packSize": "Sachet of 21.8 g", "mrp": 24, "quantity": 95, "statusOverride": "", "batchNumber": "EL4455", "expiryDate": "2028-05-31", "prescriptionRequired": false, "notes": "Dissolve one full sachet in 1 litre clean drinking water", "updatedAt": 1798617600000 },
+    "med_012": { "name": "Montair LC Tablet", "genericName": "Montelukast 10mg + Levocetirizine 5mg", "brand": "Montair LC", "manufacturer": "Cipla Ltd", "category": "Cold, Cough & Allergy", "packSize": "Strip of 15 tablets", "mrp": 330, "quantity": 16, "statusOverride": "", "batchNumber": "ML7120", "expiryDate": "2027-10-31", "prescriptionRequired": true, "notes": "", "updatedAt": 1798614000000 },
+    "med_013": { "name": "Okacet Tablet", "genericName": "Cetirizine 10mg", "brand": "Okacet", "manufacturer": "Cipla Ltd", "category": "Cold, Cough & Allergy", "packSize": "Strip of 10 tablets", "mrp": 22, "quantity": 70, "statusOverride": "", "batchNumber": "OK1930", "expiryDate": "2028-03-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798624800000 },
+    "med_014": { "name": "Benadryl Cough Formula", "genericName": "Diphenhydramine + Ammonium Chloride + Sodium Citrate", "brand": "Benadryl", "manufacturer": "Kenvue India", "category": "Cold, Cough & Allergy", "packSize": "Bottle of 100 ml", "mrp": 138, "quantity": 0, "statusOverride": "", "batchNumber": "BN6201", "expiryDate": "2027-07-31", "prescriptionRequired": false, "notes": "Fresh stock arriving soon", "updatedAt": 1798621200000 },
+    "med_015": { "name": "Otrivin Oxy Fast Relief", "genericName": "Oxymetazoline Hydrochloride 0.05%", "brand": "Otrivin", "manufacturer": "Haleon India", "category": "Cold, Cough & Allergy", "packSize": "Spray bottle of 10 ml", "mrp": 112, "quantity": 11, "statusOverride": "", "batchNumber": "OT5031", "expiryDate": "2027-11-30", "prescriptionRequired": false, "notes": "", "updatedAt": 1798617600000 },
+    "med_016": { "name": "Glycomet-GP 2 Tablet", "genericName": "Glimepiride 2mg + Metformin 500mg SR", "brand": "Glycomet-GP", "manufacturer": "USV Pvt Ltd", "category": "Diabetes Care", "packSize": "Strip of 15 tablets", "mrp": 196, "quantity": 26, "statusOverride": "", "batchNumber": "GP2881", "expiryDate": "2027-12-31", "prescriptionRequired": true, "notes": "", "updatedAt": 1798614000000 },
+    "med_017": { "name": "Janumet 50/500 Tablet", "genericName": "Sitagliptin 50mg + Metformin 500mg", "brand": "Janumet", "manufacturer": "MSD Pharmaceuticals", "category": "Diabetes Care", "packSize": "Strip of 15 tablets", "mrp": 365, "quantity": 5, "statusOverride": "", "batchNumber": "JM3108", "expiryDate": "2027-03-10", "prescriptionRequired": true, "notes": "Check expiry before dispensing", "updatedAt": 1798624800000 },
+    "med_018": { "name": "Accu-Chek Active Strips", "genericName": "Blood Glucose Test Strips", "brand": "Accu-Chek", "manufacturer": "Roche Diabetes Care", "category": "Diabetes Care", "packSize": "Box of 50 strips", "mrp": 975, "quantity": 8, "statusOverride": "", "batchNumber": "AC9182", "expiryDate": "2027-08-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798621200000 },
+    "med_019": { "name": "Telma 40 Tablet", "genericName": "Telmisartan 40mg", "brand": "Telma", "manufacturer": "Glenmark Pharmaceuticals", "category": "Cardiac & BP", "packSize": "Strip of 15 tablets", "mrp": 245, "quantity": 31, "statusOverride": "", "batchNumber": "TM4402", "expiryDate": "2028-02-29", "prescriptionRequired": true, "notes": "", "updatedAt": 1798617600000 },
+    "med_020": { "name": "Amlokind-AT Tablet", "genericName": "Amlodipine 5mg + Atenolol 50mg", "brand": "Amlokind", "manufacturer": "Mankind Pharma", "category": "Cardiac & BP", "packSize": "Strip of 15 tablets", "mrp": 48, "quantity": 42, "statusOverride": "", "batchNumber": "AK7715", "expiryDate": "2028-01-31", "prescriptionRequired": true, "notes": "", "updatedAt": 1798614000000 },
+    "med_021": { "name": "Ecosprin 75 Tablet", "genericName": "Aspirin 75mg Gastro-Resistant", "brand": "Ecosprin", "manufacturer": "USV Pvt Ltd", "category": "Cardiac & BP", "packSize": "Strip of 14 tablets", "mrp": 6.5, "quantity": 80, "statusOverride": "", "batchNumber": "EC1120", "expiryDate": "2028-04-30", "prescriptionRequired": true, "notes": "", "updatedAt": 1798624800000 },
+    "med_022": { "name": "Atorva 10 Tablet", "genericName": "Atorvastatin 10mg", "brand": "Atorva", "manufacturer": "Zydus Cadila", "category": "Cardiac & BP", "packSize": "Strip of 15 tablets", "mrp": 98, "quantity": 0, "statusOverride": "", "batchNumber": "AT3044", "expiryDate": "2027-10-31", "prescriptionRequired": true, "notes": "Temporarily out of stock", "updatedAt": 1798621200000 },
+    "med_023": { "name": "Shelcal 500 Tablet", "genericName": "Calcium 500mg + Vitamin D3 250 IU", "brand": "Shelcal", "manufacturer": "Torrent Pharmaceuticals", "category": "Vitamins & Supplements", "packSize": "Strip of 15 tablets", "mrp": 145, "quantity": 34, "statusOverride": "", "batchNumber": "SH6512", "expiryDate": "2028-03-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798617600000 },
+    "med_024": { "name": "Neurobion Forte Tablet", "genericName": "Vitamin B Complex with B12", "brand": "Neurobion", "manufacturer": "Procter & Gamble Health", "category": "Vitamins & Supplements", "packSize": "Strip of 30 tablets", "mrp": 44, "quantity": 56, "statusOverride": "", "batchNumber": "NB8230", "expiryDate": "2028-01-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798614000000 },
+    "med_025": { "name": "Limcee 500 Chewable", "genericName": "Vitamin C (Ascorbic Acid) 500mg", "brand": "Limcee", "manufacturer": "Abbott Healthcare", "category": "Vitamins & Supplements", "packSize": "Strip of 15 tablets", "mrp": 25, "quantity": 62, "statusOverride": "", "batchNumber": "LC4110", "expiryDate": "2027-12-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798624800000 },
+    "med_026": { "name": "Betadine 5% Ointment", "genericName": "Povidone Iodine 5% w/w", "brand": "Betadine", "manufacturer": "Win-Medicare Pvt Ltd", "category": "First Aid & Antiseptics", "packSize": "Tube of 20 g", "mrp": 138, "quantity": 17, "statusOverride": "", "batchNumber": "BT2901", "expiryDate": "2027-11-30", "prescriptionRequired": false, "notes": "For external use only", "updatedAt": 1798621200000 },
+    "med_027": { "name": "Volini Pain Relief Gel", "genericName": "Diclofenac Diethylamine + Linseed Oil + Methyl Salicylate", "brand": "Volini", "manufacturer": "Sun Pharma", "category": "First Aid & Antiseptics", "packSize": "Tube of 30 g", "mrp": 135, "quantity": 21, "statusOverride": "", "batchNumber": "VL7033", "expiryDate": "2027-12-31", "prescriptionRequired": false, "notes": "", "updatedAt": 1798617600000 },
+    "med_028": { "name": "Candid-B Cream", "genericName": "Clotrimazole 1% + Beclometasone 0.025%", "brand": "Candid-B", "manufacturer": "Glenmark Pharmaceuticals", "category": "Dermatology & Skin Care", "packSize": "Tube of 20 g", "mrp": 149, "quantity": 9, "statusOverride": "", "batchNumber": "CB5512", "expiryDate": "2027-09-30", "prescriptionRequired": true, "notes": "", "updatedAt": 1798614000000 },
+    "med_029": { "name": "Refresh Tears Eye Drops", "genericName": "Carboxymethylcellulose Sodium 0.5%", "brand": "Refresh Tears", "manufacturer": "Allergan India", "category": "Eye & Ear Care", "packSize": "Bottle of 10 ml", "mrp": 162, "quantity": 12, "statusOverride": "", "batchNumber": "RT1408", "expiryDate": "2027-09-30", "prescriptionRequired": false, "notes": "", "updatedAt": 1798624800000 },
+    "med_030": { "name": "Asthalin 100mcg Inhaler", "genericName": "Salbutamol 100mcg HFA Inhaler", "brand": "Asthalin", "manufacturer": "Cipla Ltd", "category": "Respiratory & Asthma", "packSize": "Canister of 200 metered doses", "mrp": 175, "quantity": 3, "statusOverride": "", "batchNumber": "AS9204", "expiryDate": "2027-11-30", "prescriptionRequired": true, "notes": "", "updatedAt": 1798621200000 }
+  }
+}

@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Local environment secrets (one per customer deployment)
+.env
+.env.local
+.env.*.local
+
+# Firebase local artifacts
+.firebase/
+.firebaserc
+firebase-debug.log
+database-debug.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.local
